@@ -1,3 +1,5 @@
+
+
 h1{
     color: rgb(3, 50, 3);
     font-weight: 100;
@@ -5,8 +7,12 @@ h1{
     padding: 0;
     margin: 0;
 }
+
 body{
     font-family: Arial, Helvetica, sans-serif;
+    height: auto;
+    margin: auto;
+    width: 70%;
 }
 .heading{
     display: grid;
@@ -33,9 +39,42 @@ nav a:hover{
 nav a:active{
     font-size: 20px,
 }
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#ffffff, #509977);
+    gap: 20px;
+}
+.about{
+    line-height: 20px;
+    color: #282929;
+    font-size: small;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: left;
+    gap: 10px;
+    align-items: center;
+}
+.extra{
+
+    line-height: 20px;
+    color: #282929;
+    font-size: small;
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    text-align: left;
+    gap: 10px;
+    align-items: center;
+    background-color: #e7e3e3;
+
+}
 img{
-    padding: 20px;
-    border-radius: 10px;
+    object-fit: cover;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;     
 }
 
 figcaption{
@@ -117,16 +156,63 @@ footer{
 
 form{
     background-color: #e7e3e3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     font-size: small;
     color:#509977;
     line-height: 30px;
     padding: 10px;
     margin: 10px;
     border-radius: 10px;
+    padding: 20px;
+
+}
+.form-input{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+form:nth-child(5){
+    display: flex;
+    flex-direction: row;
+}
+.news{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
 }
 input, textarea, select{
     border: 1px solid #509977;
     border-radius: 8px;
     padding: 5px;
-    margin: 5px;
+    margin: 10px;
 }
+input:focus{
+    border: 1px solid rgb(242, 224, 202);
+}
+
+button{
+    border-radius: 6px;
+    width: 70px;
+    height: 40px;
+    color: #509977;
+    font-size: small;
+    padding: 5px;
+    border: 1px solid #509977;
+}
+
+button:hover{
+    background-color: #509977;
+    color: #e7e3e3;
+    cursor: pointer;
+    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+}
+
+
+
+

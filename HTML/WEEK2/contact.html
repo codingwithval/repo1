@@ -9,7 +9,7 @@
 <body>
     <header>
         <div class="heading">
-            <svg fill="rgb(3, 50, 3)" version="1.1" width="30px" height="30px" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 329.013 329.013" xml:space="preserve">
+            <svg fill="#509977" version="1.1" width="38px" height="38px" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 329.013 329.013" xml:space="preserve">
                 <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
                 <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
                 <g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> 
@@ -29,28 +29,51 @@
         </nav>
         <br>
     </header>
-
-    <form action="submit">
-        <label for="name">Name:</label>
-        <input type="text" id="name" required>
-        <br><br>
-        <label for="email">Email:</label>
-        <input type="email" id="email" required>
-        <br><br>
-        <label for="subject">Subject:</label>
-        <select id="subject">
-            <option>Enquiry</option>
-            <option>Complaint</option>
-            <option>Connect</option>
-            <option>Opportunity</option>
-            <option selected>Just saying hi!</option>
-        </select>
-        <br><br>
-        <label for="message">Message:</label>
-        <textarea id="message" rows="10" cols="30" required></textarea>
-        <br><br>
-        <button type="submit">Send</button>
-    </form>
+    <main>
+        <form action="submit">
+            <h3>Get In Touch!</h3>
+            <div class="form-input">
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" required>
+            </div>
+            <div class="form-input">
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" required>
+            </div>
+            <div class="form-input">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-input">
+                <p>Are you 18 years or older?</p>
+                <div class="uno">
+                    <input type="radio" id="yes" name="age">
+                    <label for="yes">Yes</label>
+                    <input type="radio" id="no" name="age">
+                    <label for="no">No</label>
+                </div>
+            </div>
+            <div class="form-input news">
+                <label for="newsletter">Subscribe to my weekly newsletter?</label>
+                <input type="checkbox" id="newsletter" name="news">
+            </div>
+            <div class="form-input">
+                <label for="subject">Subject:</label>
+                <select id="subject">
+                    <option>Enquiry</option>
+                    <option>Complaint</option>
+                    <option>Connect</option>
+                    <option>Opportunity</option>
+                    <option selected>Just saying hi!</option>
+                </select>
+            </div>
+            <div class="form-input">
+                <label for="message">Message:</label>
+                <textarea id="message" rows="10" cols="30" required></textarea>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </main>
     <footer>
         <p>&copy 2026 All rights reserved</p>
         <address>
